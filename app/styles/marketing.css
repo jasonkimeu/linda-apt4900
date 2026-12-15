@@ -1,0 +1,192 @@
+/*
+ * Marketing-page motion (docs/DESIGN.md §4: "Marketing reveals, 500 to 800 ms,
+ * staggered 60 ms"). Everything here is CSS so prerendered pages animate before
+ * JavaScript arrives and never stay hidden if it fails. The global
+ * prefers-reduced-motion rule in app.css collapses all of it to the end state.
+ */
+/* Newsreader italic, subset to Latin with the weight axis kept
+   (scripts/subset-fonts.py); used for one or two accent words per headline. */
+@font-face {
+  font-family: "Newsreader Variable";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url("../assets/fonts/newsreader-italic-latin.woff2") format("woff2");
+}
+
+/* Hero entrance: plays once on first paint. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+.rise {
+  animation: rise 900ms var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 90ms);
+}
+
+/* The headline and lead paragraph are the page's largest content: they slide
+   without fading, so they paint at first render even while JavaScript loads
+   on a slow phone (Largest Contentful Paint ignores transparent text). */
+@keyframes rise-solid {
+  from {
+    transform: translateY(14px);
+  }
+}
+.rise-solid {
+  animation: rise 900ms var(--ease-out) both;
+  animation-name: rise-solid;
+  animation-delay: calc(var(--i, 0) * 90ms);
+}
+
+/*
+ * Scroll reveals. `useScrollReveal` marks only elements that start below the
+ * fold as pending, so nothing on screen at load ever flashes or waits for JS.
+ */
+[data-reveal-state="pending"] {
+  opacity: 0;
+  transform: translateY(18px);
+}
+[data-reveal-state="in"] {
+  transition:
+    opacity 700ms var(--ease-out),
+    transform 700ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 60ms);
+}
+
+/* The consent story (hero): an SMS arrives, the parent replies, the answer is
+   recorded and the class ring fills. One continuous story, played once. */
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+}
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+/* Hidden (not just transparent) until it starts, so nothing invisible can take focus. */
+@keyframes fade {
+  from {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes typing {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  10%,
+  90% {
+    opacity: 1;
+  }
+}
+@keyframes dot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+@keyframes ring-fill {
+  from {
+    stroke-dashoffset: 100;
+  }
+}
+@keyframes check-draw {
+  from {
+    stroke-dashoffset: 24;
+  }
+}
+
+/* Rewound and held until the story scrolls into view. */
+.story-paused,
+.story-paused * {
+  animation-play-state: paused !important;
+}
+
+.story-pop {
+  animation: pop 520ms var(--ease-out) both;
+}
+.story-slide {
+  animation: slide-up 640ms var(--ease-out) both;
+}
+.story-fade {
+  animation: fade 400ms var(--ease-out) both;
+}
+.story-typing {
+  animation: typing 900ms linear both;
+}
+.story-typing span {
+  animation: dot 900ms ease-in-out infinite;
+}
+.story-typing span:nth-child(2) {
+  animation-delay: 150ms;
+}
+.story-typing span:nth-child(3) {
+  animation-delay: 300ms;
+}
+.story-ring {
+  animation: ring-fill 1400ms var(--ease-out) both;
+}
+.story-check {
+  stroke-dasharray: 24;
+  animation: check-draw 420ms var(--ease-out) both;
+}
+
+/* Guarantee seal: the shield outline draws once when revealed (signature moment). */
+[data-reveal-state="pending"] .seal-path {
+  stroke-dashoffset: 100;
+}
+.seal-path {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1200ms var(--ease-in-out) 200ms;
+}
+
+/* FAQ (<details>): animate the height where ::details-content is supported. */
+.faq {
+  interpolate-size: allow-keywords;
+}
+.faq details::details-content {
+  block-size: 0;
+  overflow: hidden;
+  transition:
+    block-size 240ms var(--ease-out),
+    content-visibility 240ms allow-discrete;
+}
+.faq details[open]::details-content {
+  block-size: auto;
+}
+
+/* Health Check: each question slides in from the trailing edge. */
+@keyframes question-in {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+}
+.question-in {
+  animation: question-in 280ms var(--ease-out) both;
+}
+
+/* Faint dotted field behind the hero, fading out at the edges. */
+.dot-field {
+  background-image: radial-gradient(var(--line) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(
+    ellipse 70% 60% at 50% 30%,
+    #000 30%,
+    transparent 75%
+  );
+}

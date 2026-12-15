@@ -1,0 +1,40 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "linda",
+  "compatibility_date": "2026-10-01",
+
+  // Static assets for everything except /c/*, the parent consent page, which
+  // the Consent Worker proxies to Convex (docs/ARCHITECTURE.md ADR-10).
+  // `_headers` (generated at build, scripts/postbuild.mjs) sets security
+  // headers on every asset; `_redirects` serves the SPA shell for /app/*.
+  "main": "./worker/index.ts",
+  "assets": {
+    "directory": "./build/client",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "drop-trailing-slash",
+    "run_worker_first": ["/c/*", "/api/stats"],
+  },
+
+  // CONSENT_PROXY_SECRET is a secret (`wrangler secret put`), matching the
+  // Convex deployment's CONSENT_PROXY_SECRET. Learner and guardian data stay
+  // off the US production deployment until Linda's Kenyan hosting passes the
+  // residency gate (docs/ARCHITECTURE.md §8, ADR-12): until then the consent
+  // page runs on the development deployment, with synthetic data only.
+  "vars": {
+    "CONVEX_SITE_URL": "https://elated-albatross-821.convex.site",
+  },
+
+  // 30 consent-page requests per minute per client IP.
+  "ratelimits": [
+    {
+      "name": "CONSENT_LIMITER",
+      "namespace_id": "4901",
+      "simple": { "limit": 30, "period": 60 },
+    },
+  ],
+
+  "observability": {
+    "enabled": true,
+  },
+}

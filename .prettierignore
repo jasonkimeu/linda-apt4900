@@ -1,0 +1,8 @@
+build/
+.react-router/
+convex/_generated/
+node_modules/
+coverage/
+bun.lock
+*.md
+LICENSE

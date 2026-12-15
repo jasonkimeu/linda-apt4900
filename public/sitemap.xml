@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Keep in step with prerendered public routes (react-router.config.ts) and SITE.url (app/lib/site.ts). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://linda.jasonkimeu.workers.dev/</loc></url>
+  <url><loc>https://linda.jasonkimeu.workers.dev/health-check</loc></url>
+  <url><loc>https://linda.jasonkimeu.workers.dev/start</loc></url>
+  <url><loc>https://linda.jasonkimeu.workers.dev/start/walkthrough</loc></url>
+  <url><loc>https://linda.jasonkimeu.workers.dev/start/question</loc></url>
+  <url><loc>https://linda.jasonkimeu.workers.dev/privacy</loc></url>
+  <url><loc>https://linda.jasonkimeu.workers.dev/terms</loc></url>
+</urlset>

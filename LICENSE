@@ -1,0 +1,182 @@
+PROPRIETARY SOFTWARE LICENCE
+
+Copyright (c) 2026 Jason Kimeu. All rights reserved.
+
+This licence is governed by the laws of the Republic of Kenya.
+
+---
+
+## 1. Definitions
+
+"**Software**" means the source code, object code, configuration, design assets,
+documentation and all other material contained in this repository, together with
+any modification of or derivative work based upon it.
+
+"**Licensor**" means Jason Kimeu, the author and copyright owner of the Software,
+who is registered at the University as Jason Muinde (student number 668504).
+
+"**Linda**" means the data protection compliance service operated by or for the
+Licensor using the Software.
+
+"**University**" means United States International University-Africa (USIU-Africa),
+Nairobi, Kenya.
+
+"**You**" means the natural or legal person exercising rights under this licence.
+
+## 2. Ownership
+
+The Software is licensed, not sold. The Licensor retains all right, title and
+interest in and to the Software, including all intellectual property rights
+subsisting in it under the Copyright Act, 2001 (Cap. 130, Laws of Kenya).
+
+Nothing in this licence transfers ownership of the Software to any person.
+
+## 3. Trade marks and third-party content
+
+The name "Linda", its logo and all associated brand assets belong to the
+Licensor. Names of third parties (including regulators, statutes and service
+providers) appear only to describe the Software, and this licence grants no right
+in them.
+
+Third-party open-source dependencies are governed by their own licences, which
+remain in force and are unaffected by this licence.
+
+## 4. Grant of licence
+
+Subject to Clause 5, the Licensor grants:
+
+**(a) To the University's academic staff and examiners** — a non-exclusive,
+non-transferable, royalty-free licence to access, run, inspect and evaluate the
+Software solely for the purpose of assessing the coursework submitted by the
+Licensor for APT 4900UB (Applied Computer Technology Project) and any related examination
+or academic-integrity review.
+
+**(b) To any other person** — no licence. No other person may use, copy, modify,
+merge, publish, distribute, sublicense or sell any part of the Software without
+the Licensor's prior written permission.
+
+Use of the hosted Linda service by schools is governed by Linda's separate terms
+of service and data processing agreement, not by this licence.
+
+## 5. Restrictions
+
+Except to the extent that the Copyright Act, 2001 permits an act
+notwithstanding a contractual term to the contrary, You shall not:
+
+(a) distribute, publish, sublicense, sell, rent, lease or lend the Software to
+    any third party;
+
+(b) remove, obscure or alter any copyright, trade mark or proprietary notice;
+
+(c) use the Software, or any part of it, to build a product or service that
+    competes with Linda;
+
+(d) reverse engineer, decompile or disassemble any part of the Software that is
+    distributed in object form, except as permitted by law; or
+
+(e) represent the Software as Your own work.
+
+## 6. Confidentiality
+
+The source code, configuration and any other non-public material in this
+repository are confidential. You shall not disclose them to any person other than
+an employee, officer, examiner or professional adviser who needs them for a
+purpose permitted by Clause 4 and who is bound by obligations of confidence no
+less protective than these. This clause does not apply to information that is
+already public, including the Licensor's published academic work describing the
+Software.
+
+## 7. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT.
+
+The Software is a compliance workflow tool. It does not provide legal advice, and
+its outputs (including any document drafted with the help of artificial
+intelligence) must be reviewed by a responsible person before use.
+
+To the fullest extent permitted by law, all warranties, conditions and terms
+implied by statute or common law are excluded. Nothing in this clause excludes
+or limits any right that cannot lawfully be excluded or limited under the laws
+of Kenya, including under the Consumer Protection Act, 2012.
+
+## 8. Limitation of liability
+
+To the fullest extent permitted by the laws of Kenya, the Licensor shall not be
+liable for any indirect, incidental, special, consequential or punitive loss, or
+for any loss of profit, revenue, business, goodwill, data or anticipated saving,
+however arising, whether in contract, tort (including negligence), breach of
+statutory duty or otherwise, and whether or not the Licensor was advised of the
+possibility of such loss.
+
+Nothing in this licence excludes or limits the Licensor's liability for death or
+personal injury caused by negligence, for fraud or fraudulent
+misrepresentation, or for any other liability that cannot lawfully be excluded
+or limited.
+
+## 9. Data protection
+
+Personal data processed through the Software is processed in accordance with the
+Data Protection Act, 2019 (Kenya) and the regulations made under it, including
+the Data Protection (General) Regulations, 2021.
+
+Where a school uses Linda, the school is the data controller of the personal
+data it records about its learners, guardians and staff, and the operator of
+Linda (the Licensor, or a company the Licensor incorporates to operate Linda)
+acts as its data processor under a written data processing agreement.
+
+Any person who obtains access to personal data through the Software under this
+licence (including for academic assessment) shall use synthetic data only, or,
+where real data is unavoidably encountered, shall stop, keep it confidential and
+notify the Licensor without delay.
+
+## 10. Term and termination
+
+This licence takes effect on the date You first access the Software and
+continues until terminated.
+
+The Licensor may terminate this licence with immediate effect by written notice
+if You breach any of its terms and, where the breach is capable of remedy, fail
+to remedy it within fourteen (14) days of being asked to do so.
+
+On termination You shall immediately cease all use of the Software and destroy
+or return all copies in Your possession or control. Clauses 2, 3, 6, 7, 8, 9,
+11 and 12 survive termination.
+
+## 11. Governing law
+
+This licence and any dispute or claim arising out of or in connection with it or
+its subject matter, whether contractual or non-contractual, is governed by and
+construed in accordance with the laws of the Republic of Kenya.
+
+## 12. Jurisdiction and dispute resolution
+
+The parties shall first attempt in good faith to resolve any dispute by
+negotiation within thirty (30) days of written notice of the dispute.
+
+Failing that, the dispute shall be referred to a single arbitrator appointed by
+agreement or, absent agreement within fourteen (14) days, by the Chairperson for
+the time being of the Chartered Institute of Arbitrators (Kenya Branch). The
+arbitration shall be conducted in Nairobi, in English, in accordance with the
+Arbitration Act, 1995 (Kenya).
+
+The arbitrator's award is final and binding. Nothing in this clause prevents
+either party from applying to the courts of Kenya for urgent interim or
+injunctive relief, or for the recognition and enforcement of an award.
+
+## 13. General
+
+**Severance.** If any provision is held invalid or unenforceable, it shall be
+severed and the remainder shall continue in full force.
+
+**No waiver.** A failure or delay in exercising any right is not a waiver of it.
+
+**Entire agreement.** This licence is the entire agreement between the parties
+in respect of the Software, save for Linda's separate terms of service and data
+processing agreement referred to in Clause 4.
+
+---
+
+For permissions beyond the scope of this licence, contact the Licensor through
+this repository.

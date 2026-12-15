@@ -1,0 +1,8 @@
+# The staff app and the Parent Trust pages are client-rendered: serve React
+# Router's route-agnostic SPA shell for every /app and /trust URL
+# (react-router.config.ts). The target has no .html
+# extension on purpose: with html_handling "drop-trailing-slash", a rewrite to
+# "/__spa-fallback.html" becomes a 307 redirect to "/__spa-fallback".
+/app /__spa-fallback 200
+/app/* /__spa-fallback 200
+/trust/* /__spa-fallback 200

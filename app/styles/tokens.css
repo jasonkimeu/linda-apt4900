@@ -1,0 +1,39 @@
+/*
+ * Linda design tokens — the single source of truth (docs/DESIGN.md §3–4).
+ * Light mode only in v1: white is the brand.
+ */
+:root {
+  color-scheme: light;
+
+  /* Colour */
+  --bg: #ffffff;
+  --surface: #f7f7f5;
+  --surface-2: #efefec;
+  --ink: #0a0a0b;
+  --ink-2: #3d3d42;
+  --muted: #6b6b73; /* 4.9:1 on white */
+  --line: #e7e7e4; /* decorative hairlines only */
+  --line-strong: #8e8e93; /* control boundaries, 3.3:1 on white */
+  --brand: #0e6b4e;
+  --brand-ink: #08452f;
+  --brand-tint: #e9f4ef;
+  --amber: #b45309;
+  --amber-tint: #fdf3e7;
+  --red: #b42318;
+  --red-tint: #fdecea;
+  --red-strong: #912018; /* pressed destructive */
+
+  /* Motion */
+  --dur-1: 120ms;
+  --dur-2: 180ms;
+  --dur-3: 240ms;
+  /* Also declared in app.css @theme for the ease-* utilities; defined here so
+     inline styles and plain CSS can read them at runtime. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+
+  /* Shell metrics (iOS conventions) */
+  --tabbar-height: 49px;
+  --navbar-height: 44px;
+  --sidebar-width: 240px;
+}
