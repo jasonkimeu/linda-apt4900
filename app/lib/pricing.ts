@@ -75,7 +75,7 @@ export const DONE_FOR_YOU = 49_000;
 export const ONBOARDING_FEE = 9_900;
 export const FOUNDING_PLACES = 20;
 
-/** The Grand Slam stack (docs/OFFER.md §2.2). Values are estimates, footnoted on the page. */
+/** The offer stack (docs/OFFER.md §2.2). Values are estimates, footnoted on the page. */
 export const STACK: readonly {
   name: string;
   what: string;

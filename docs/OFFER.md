@@ -1,4 +1,4 @@
-# Linda — Offer, Pricing and Money Model
+# Linda — Offer, Pricing and Revenue Model
 
 Status: **M0. Launch hypothesis, to be tested on real schools and raised as proof grows.** Last updated 2026-10-22.
 
@@ -10,7 +10,7 @@ Status: **M0. Launch hypothesis, to be tested on real schools and raised as proo
 
 ## 1. Market and avatar
 
-**Starving-crowd test** (`market-selection.md`):
+**Market test**:
 
 | Indicator | Evidence |
 |---|---|
@@ -25,13 +25,13 @@ Status: **M0. Launch hypothesis, to be tested on real schools and raised as proo
 
 ---
 
-## 2. Grand Slam Offer construction
+## 2. Offer construction
 
-**Dream outcome (destination + time):** *"Be the school parents trust with their children's data: registration-ready in 14 days and every parent's consent on record by the end of term."* Status framing: the director can show the board, parents and an inspector proof that the school protects children's data.
+**Desired outcome (destination + time):** *"Be the school parents trust with their children's data: registration-ready in 14 days and every parent's consent on record by the end of term."* Status framing: the director can show the board, parents and an inspector proof that the school protects children's data.
 
 ### 2.1 Problems → solutions
 
-Value-equation flavours: **D** dream outcome ("not worth it"), **L** likelihood ("won't work for me"), **E** effort and sacrifice ("too hard"), **T** time ("too slow").
+Objection types: **D** desired outcome ("not worth it"), **L** likelihood ("won't work for me"), **E** effort and sacrifice ("too hard"), **T** time ("too slow").
 
 | # | Problem in the director's words | Flavour | Solution ("How to…") | Delivery vehicle |
 |---|---|---|---|---|
@@ -103,10 +103,10 @@ Kenyan schools run three terms a year. Linda **quotes the annual price first** (
 | **Essentials** (downsell) | Up to 300 learners | **KES 39,900 / year** (3 terms at list price: KES 44,700) | KES 14,900 per term | Full stack; 6 SMS segments per learner per term included |
 
 - **One-time upsell, Done-For-You Setup: KES 49,000.** We build your inventory, suppliers and first consent campaign with you. Offered at signup.
-- **Onboarding fee KES 9,900**, waived on annual plans (a closing lever: keep a fee you can waive, per `pricing.md` §4, play 7).
+- **Onboarding fee KES 9,900**, waived on annual plans (a closing lever: a fee that can be waived).
 - Per-learner framing only where true: Complete is **under KES 100 per learner per year at 1,000 learners**.
 - Extra SMS beyond the bundle: billed at cost plus a small margin, shown before sending.
-- Prices **rise at least once a year**, tested on new customers first (`pricing.md` §5). No lifetime deals.
+- Prices **rise at least once a year**, tested on new customers first. No lifetime deals.
 - **Founding Schools (honest scarcity):** the first 20 paying schools keep their founding price for 12 months. Real onboarding capacity while the founder delivers setup: 5 schools per week.
 
 Value check: the first penalty against a school (2023) was KES 4.55 million; Complete costs about 2% of that each year, and the stack is worth more than three times its price.
@@ -127,7 +127,7 @@ Reason why, stated plainly: *"We only win when your school is protected."*
 
 ---
 
-## 5. Money model (built one stage at a time, `money-models.md`)
+## 5. Revenue model (built one stage at a time)
 
 | Stage | Offer | Mechanism |
 |---|---|---|
@@ -137,7 +137,7 @@ Reason why, stated plainly: *"We only win when your school is protected."*
 | **Continuity** | Annual renewal; termly re-consent; renewal reminder 30 days before the plan ends | Billing matches the school calendar |
 | **Referral** | "Protect a friend's school": **KES 10,000 credit** for both schools when the referred school pays | Directors know each other through associations and networks |
 
-**30-day standard** (`customer-financed-acquisition.md`): an annual Complete school pays KES 94,900 up front; direct-outreach cost per school should stay well under that, so each school funds the next.
+**30-day standard**: an annual Complete school pays KES 94,900 up front; direct-outreach cost per school should stay well under that, so each school funds the next.
 
 ---
 
@@ -150,7 +150,7 @@ Reason why, stated plainly: *"We only win when your school is protected."*
 
 ---
 
-## 7. Proof plan (`proof-testimonials.md`)
+## 7. Proof plan
 
 1. **Three pilot schools** (committed in the approved Project Selection) get Complete free for one term in exchange for before/after numbers (days to registration-ready, consent reply rate), a recorded director testimonial and permission to name the school. Pilots start only after the launch gates (`docs/ARCHITECTURE.md` §13), including IRB and NACOSTI approval for any research use.
 2. Publish **real numbers** as they arrive: median days to registration-ready, consent reply rate within 72 hours, share of parents reached by SMS reply versus link.
@@ -161,7 +161,7 @@ Reason why, stated plainly: *"We only win when your school is protected."*
 ## 8. First dollar plan
 
 1. **As soon as the marketing site is live (M2):** take **fully refundable founding-school deposits** through a Lipa na M-Pesa Till, with onboarding scheduled after the launch gates. No school data is processed before then.
-2. **Warm outreach (Rule of 100):** school directors in Jason's network, USIU-Africa alumni who run schools, parents who know directors.
+2. **Warm outreach (100 contacts a day):** school directors in Jason's network, USIU-Africa alumni who run schools, parents who know directors.
 3. **Cold outreach:** Nairobi private schools not on the ODPC register (the register is public), opening with the Health Check, not a pitch.
 4. **Association route:** offer a free 30-minute "Data Protection for Schools" talk to a Kenya Private Schools Association chapter (Free Presentation play).
 5. **First paying school** on Complete, annual, with the Ready-in-14 Promise, once the launch gates are passed; payment by M-Pesa STK Push (M8).

@@ -25,7 +25,7 @@ SDGs addressed: **SDG 4** (Quality Education: safe learning environments), **SDG
 | `convex/*.test.ts`, `convex/lib/*.test.ts` | Backend unit and integration tests (Vitest + convex-test) |
 | `worker/` | Cloudflare Worker: the parent consent page proxy (`/c/*`) and the statistics proxy (`/api/stats`) |
 | `scripts/` | Build checks (Content Security Policy generation and verification) |
-| `docs/` | Architecture (`ARCHITECTURE.md`), design system (`DESIGN.md`), offer and pricing (`OFFER.md`) |
+| `docs/` | Architecture (`ARCHITECTURE.md`), design system (`DESIGN.md`), offer, pricing and revenue model (`OFFER.md`) |
 | `report/` | Final project report (Chapters 1–6) and the demonstration guide |
 | `SECURITY.md` | Security controls and how to report a vulnerability |
 
@@ -39,7 +39,7 @@ Users                   Cloudflare (edge)                    Convex (backend + d
 School staff ──HTTPS──▶ Static React app ──WebSocket──▶      Queries / mutations / actions  ───▶  Claude API (drafts; no learner data)
 Parents (SMS/link) ───▶ Worker /c/* ───────HTTPS──────▶      HTTP actions (/c, /sms, /pay)  ───▶  Africa's Talking (two-way SMS)
 Examiner / public ────▶ Worker /api/stats ─HTTPS──────▶      GET /api/stats → stats.forSchool ──▶ M-Pesa Daraja (STK Push + Query)
-                                                             Document database (24 tables, indexed by school)
+                                                             Document database (23 tables, indexed by school)
                                                              Crons: reminders, deadlines, retention
 ```
 
@@ -111,7 +111,7 @@ GET https://linda.jasonkimeu.workers.dev/api/stats
 GET https://<deployment>.convex.site/api/stats      (the same response, straight from Convex)
 ```
 
-Example response, abridged:
+Example response (abridged; the live response lists keys alphabetically and has a few more counters):
 
 ```json
 {

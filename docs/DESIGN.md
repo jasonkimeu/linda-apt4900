@@ -193,7 +193,7 @@ Every component documents: anatomy, states (default, hover, focus-visible, activ
 2. Proof bar: hard facts, each with its source (ODPC registration is mandatory for schools; the KES 4.55 million fine; about 15,800 registered organisations but only about 170 with school-like names).
 3. The problem, in the director's words.
 4. How Linda works: three steps with the signature hero animation.
-5. The stack: every component with its value (Grand Slam Offer).
+5. The stack: every component with its value.
 6. The guarantee.
 7. Pricing: anchor (Concierge for School Groups) first, then Complete and Essentials.
 8. FAQ: objections answered (cost, time, "we are too small", "is this legal advice?", data residency).
